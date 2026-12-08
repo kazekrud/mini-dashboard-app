@@ -1,6 +1,6 @@
 # Mini Dashboard App
 
-A personal web dashboard designed to collect and display useful information about New Zealand that I personally chose.
+A personal web dashboard designed to collect and display useful information about New Zealand based on selected topics and personal interests.
 
 This project is developed as a practical learning project to explore backend development, REST API design, Linux server administration, Docker, CI/CD, and DevOps practices.
 
